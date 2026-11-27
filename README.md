@@ -43,3 +43,5 @@ real game looks like.
 ## License
 
 MIT — see `LICENSE`.
+
+[![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01) [![rank](https://make.fun/badge/turkey-run-game-01/ibnudot/gobbles-great-escape/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01) [![reward](https://make.fun/badge/turkey-run-game-01/ibnudot/gobbles-great-escape/reward.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
